@@ -1,0 +1,193 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="5" passed="5" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2025-08-30T11:50:37 IST" name="Default suite" finished-at="2025-08-30T11:50:41 IST" duration-ms="4499">
+    <groups>
+    </groups>
+    <test started-at="2025-08-30T11:50:37 IST" name="Default test" finished-at="2025-08-30T11:50:41 IST" duration-ms="4499">
+      <class name="com.api.test.DDTest">
+        <test-method signature="testPostUser(java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String)[pri:1, instance:com.api.test.DDTest@38425407]" started-at="2025-08-30T11:50:38 IST" name="testPostUser" data-provider="Data" finished-at="2025-08-30T11:50:41 IST" duration-ms="2527" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[1001]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[testUser1]]>
+              </value>
+            </param>
+            <param index="2">
+              <value>
+                <![CDATA[FirstName1]]>
+              </value>
+            </param>
+            <param index="3">
+              <value>
+                <![CDATA[LastName1]]>
+              </value>
+            </param>
+            <param index="4">
+              <value>
+                <![CDATA[fl1@gmail.com]]>
+              </value>
+            </param>
+            <param index="5">
+              <value>
+                <![CDATA[testUser@1]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testPostUser -->
+        <test-method signature="testPostUser(java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String)[pri:1, instance:com.api.test.DDTest@38425407]" started-at="2025-08-30T11:50:41 IST" name="testPostUser" data-provider="Data" finished-at="2025-08-30T11:50:41 IST" duration-ms="45" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[1002]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[testUser2]]>
+              </value>
+            </param>
+            <param index="2">
+              <value>
+                <![CDATA[FirstName2]]>
+              </value>
+            </param>
+            <param index="3">
+              <value>
+                <![CDATA[LastName2]]>
+              </value>
+            </param>
+            <param index="4">
+              <value>
+                <![CDATA[fl2@gmail.com]]>
+              </value>
+            </param>
+            <param index="5">
+              <value>
+                <![CDATA[testUser@2]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testPostUser -->
+        <test-method signature="testPostUser(java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String)[pri:1, instance:com.api.test.DDTest@38425407]" started-at="2025-08-30T11:50:41 IST" name="testPostUser" data-provider="Data" finished-at="2025-08-30T11:50:41 IST" duration-ms="26" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[1003]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[testUser3]]>
+              </value>
+            </param>
+            <param index="2">
+              <value>
+                <![CDATA[FirstName3]]>
+              </value>
+            </param>
+            <param index="3">
+              <value>
+                <![CDATA[LastName3]]>
+              </value>
+            </param>
+            <param index="4">
+              <value>
+                <![CDATA[fl3@gmail.com]]>
+              </value>
+            </param>
+            <param index="5">
+              <value>
+                <![CDATA[testUser@3]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testPostUser -->
+        <test-method signature="testPostUser(java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String)[pri:1, instance:com.api.test.DDTest@38425407]" started-at="2025-08-30T11:50:41 IST" name="testPostUser" data-provider="Data" finished-at="2025-08-30T11:50:41 IST" duration-ms="22" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[1004]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[testUser4]]>
+              </value>
+            </param>
+            <param index="2">
+              <value>
+                <![CDATA[FirstName4]]>
+              </value>
+            </param>
+            <param index="3">
+              <value>
+                <![CDATA[LastName4]]>
+              </value>
+            </param>
+            <param index="4">
+              <value>
+                <![CDATA[fl4@gmail.com]]>
+              </value>
+            </param>
+            <param index="5">
+              <value>
+                <![CDATA[testUser@4]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testPostUser -->
+        <test-method signature="testPostUser(java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String)[pri:1, instance:com.api.test.DDTest@38425407]" started-at="2025-08-30T11:50:41 IST" name="testPostUser" data-provider="Data" finished-at="2025-08-30T11:50:41 IST" duration-ms="23" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[1005]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[testUser5]]>
+              </value>
+            </param>
+            <param index="2">
+              <value>
+                <![CDATA[FirstName5]]>
+              </value>
+            </param>
+            <param index="3">
+              <value>
+                <![CDATA[LastName5]]>
+              </value>
+            </param>
+            <param index="4">
+              <value>
+                <![CDATA[fl5@gmail.com]]>
+              </value>
+            </param>
+            <param index="5">
+              <value>
+                <![CDATA[testUser@5]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testPostUser -->
+      </class> <!-- com.api.test.DDTest -->
+    </test> <!-- Default test -->
+  </suite> <!-- Default suite -->
+</testng-results>
